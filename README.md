@@ -44,6 +44,8 @@ Welcome to my repository for mastering Java from scratch! I am utilizing my pre-
 - [02/08/2026] **Lecture 32: Java List Interface Deep Dive | ArrayList, LinkedList, Vector, Stack** (Completed)
 - [04/08/2026] **Lecture 33: Set & Map Interface in Java | Internal Working of HashMap, HashSet & TreeMap** (In Progress)
 - [05/08/2026] **Lecture 33: Set & Map Interface in Java | Internal Working of HashMap, HashSet & TreeMap** (In Progress)
+- [06/08/2026] --> [19/08/2026] : **Break: Due to Admission Related stuff at IIIT Pune**
+- [20/08/2026] **Lecture 33: Set & Map Interface in Java | Internal Working of HashMap, HashSet & TreeMap** (Completed)
 
 
 
