@@ -46,6 +46,10 @@ Welcome to my repository for mastering Java from scratch! I am utilizing my pre-
 - [05/08/2026] **Lecture 33: Set & Map Interface in Java | Internal Working of HashMap, HashSet & TreeMap** (In Progress)
 - [06/08/2026] --> [19/08/2026] : **Break: Due to Admission Related stuff at IIIT Pune**
 - [20/08/2026] **Lecture 33: Set & Map Interface in Java | Internal Working of HashMap, HashSet & TreeMap** (Completed)
+- [10/12/2026] **Lecture 34: Set & Map Methods | EnumMaps, IdentityHashMaps & More** (Completed)
+- [11/08/2026] **Lecture 35: Java Queue Interface Deep Dive | PriorityQueue & Heap** (Completed)
+- [12/08/2026] **Lecture 36: Comparable Interface in Java | Collections class | Comparing Objects** (Completed)
+- [13/08/2026] **Lecture 37: Java Lambdas & Functional Interfaces | Comparator Interface** (Completed)
 
 
 
